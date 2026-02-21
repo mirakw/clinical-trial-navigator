@@ -41,7 +41,7 @@ Output:
 ## Quick Start
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/clinical-trial-navigator.git
+git clone https://github.com/mirakw/clinical-trial-navigator.git
 cd clinical-trial-navigator
 
 pip install -r requirements.txt
